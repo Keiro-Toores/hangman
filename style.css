@@ -1,0 +1,16 @@
+body {
+    margin: 0;
+}
+
+
+#main-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+#word-container {
+    font-size: 3em;
+}
